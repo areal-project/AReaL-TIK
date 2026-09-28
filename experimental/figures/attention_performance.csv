@@ -1,0 +1,7 @@
+gpu,phase,operator,speedup,cells,campaign
+REF3,decode,attention,0.7773322780192207,16,archived_gpt6_20260905_06
+REF3,prefill,attention,0.760319825570837,4,archived_gpt6_20260905_06
+REF2,decode,attention,0.7098994371531437,16,fresh_20260906
+REF2,prefill,attention,0.9640957972812163,4,fresh_20260906
+REF1,decode,attention,0.9330581946436373,16,archived_gpt6_20260905_06
+REF1,prefill,attention,0.7923795003660299,4,archived_gpt6_20260905_06

@@ -1,0 +1,29 @@
+{
+  "gpus": {
+    "ref1": {
+      "selected_sha256": "4a7175fdfdb0f4ebcfc32983f54beed057795392e6b6e887de261ed9326544bf",
+      "selected_snapshot": "kernels/snapshots/g6_11_combined.cu",
+      "counts": {
+        "snapshots": 48,
+        "snapshots-demo": 221
+      }
+    },
+    "ref3": {
+      "selected_sha256": "0968e06cc6b664bdde4c94ead887e4df3a45333b2c6a13bd1ceb924ced287035",
+      "selected_snapshot": "kernels/snapshots/g6_a16_tail_safe.cu",
+      "counts": {
+        "snapshots": 94,
+        "snapshots-demo": 133
+      }
+    },
+    "ref2": {
+      "selected_sha256": "1ccf5519dbf37c9b8584bc8f3521fdfc2848ed4f03cfbc328498ded83beb80ee",
+      "selected_snapshot": "kernels/snapshots/g6_17_combined_current_stream.cu",
+      "counts": {
+        "snapshots": 77,
+        "snapshots-demo": 114
+      }
+    }
+  },
+  "scope": "Standalone unified forward attention for REF2, REF1, and REF3; source snapshots and recorded correctness evidence."
+}
